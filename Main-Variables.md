@@ -527,9 +527,13 @@ rhel7cis_shell_session_timeout:
 #### Interactive user UID starting point
 `rhel7cis_int_gid: 1000`
 
+#### 5.6
+#### Ability to define sugroup if other than wheel for pam.d/su
+rhel7cis_sugroup: sugroup
+
 ### Section6 vars
 
-#### RHEL-07_6.1.1 Allow ansible to adjust package descrepancies . False will just display packages with descrepancies, True will correct descrepancies
+#### RHEL-07_6.1.1 Allow ansible to adjust package descrepancies . False will just display packages with discrepancies, True will correct discrepancies
 `rhelcis_rpm_descrep_autofixes: true`
 
 #### RHEL-07_6.1.10 Allow ansible to adjust world-writable files. False will just display world-writable files, True will remove world-writable
